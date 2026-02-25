@@ -1,0 +1,7 @@
+[theme]
+primaryColor = "#2563EB"          # Azul principal (botones)
+backgroundColor = "#EFF6FF"       # Azul muy claro (fondo)
+secondaryBackgroundColor = "#DBEAFE"  # Tarjetas / bloques
+textColor = "#0F172A"             # Azul oscuro casi negro
+font = "sans serif"
+
